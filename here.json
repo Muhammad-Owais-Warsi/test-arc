@@ -1,0 +1,31 @@
+{
+  "name": "here",
+  "url": "",
+  "method": "GET",
+  "params": [],
+  "headers": [
+    {
+      "key": "Content-Type",
+      "value": "application/json",
+      "active": false
+    },
+    {
+      "key": "Content-Type",
+      "value": "text/html",
+      "active": false
+    },
+    {
+      "key": "Content-Type",
+      "value": "text/plain",
+      "active": false
+    }
+  ],
+  "auth": {
+    "type": "inherit"
+  },
+  "body": {
+    "body_type": "JSON",
+    "body": "",
+    "form": []
+  }
+}
